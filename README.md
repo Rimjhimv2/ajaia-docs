@@ -2,6 +2,7 @@
 
 A lightweight collaborative document workspace inspired by Google Docs, built with **React + Vite + TipTap**, **Express + TypeScript**, and **SQLite**.
 
+> **GitHub Repository:** https://github.com/Rimjhimv2/ajaia-docs  
 > **Live Deployment URL:** `<PASTE_YOUR_RENDER_OR_RAILWAY_URL_HERE>`  
 > **Walkthrough Video URL:** See [`VIDEO_URL.txt`](./VIDEO_URL.txt)
 

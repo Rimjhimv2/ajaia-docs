@@ -10,6 +10,7 @@
 - **Screenshot Preview**: [`docs/editor-viewer-attachments.png`](./docs/editor-viewer-attachments.png)
 
 ## Live Deployment & Video Links
+- **GitHub Repository:** https://github.com/Rimjhimv2/ajaia-docs
 - **Live Application URL:** `<PASTE_YOUR_DEPLOYED_URL_HERE>`
 - **Walkthrough Video URL:** `<PASTE_YOUR_LOOM_OR_YOUTUBE_URL_HERE>` *(also paste into `VIDEO_URL.txt`)*
 
